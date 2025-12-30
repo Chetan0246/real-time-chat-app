@@ -14,7 +14,8 @@
     "react-router-dom": "^6.20.0",
     "@supabase/supabase-js": "^2.38.4",
     "lucide-react": "^0.294.0",
-    "emoji-picker-react": "^4.4.9"
+    "emoji-picker-react": "^4.4.9",
+    "@vercel/analytics": "^1.4.0"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",
