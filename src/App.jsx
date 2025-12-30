@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { useAuth } from './hooks/useAuth'
 import { PrivateRoute } from './components/PrivateRoute'
 import { Login } from './pages/Login'
@@ -50,9 +51,12 @@ function AppRoutes() {
 
 function App() {
   return (
-    <Router>
-      <AppRoutes />
-    </Router>
+    <>
+      <Router>
+        <AppRoutes />
+      </Router>
+      <Analytics />
+    </>
   )
 }
 
