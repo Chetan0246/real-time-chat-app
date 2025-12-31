@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import { useAuth } from './hooks/useAuth'
 import { PrivateRoute } from './components/PrivateRoute'
 import { Login } from './pages/Login'
@@ -52,6 +53,7 @@ function App() {
   return (
     <Router>
       <AppRoutes />
+      <SpeedInsights />
     </Router>
   )
 }
